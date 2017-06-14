@@ -3,6 +3,10 @@
 ## Class ID:19
 ## UMKC ID:16230088
 
+
+# 1A
+ 
+
 1. Create a Scala project In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
 
 ![](https://github.com/pabolusandeep1/labassignments/blob/master/LAB1/DOCUMENTATION/SCALA_SBT.PNG)
@@ -24,3 +28,17 @@ a. Create a board, 3 iterations, at least 5 tasks and show the analytics graph. 
 ![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB1/DOCUMENTATION/burndown%20charts.PNG)
 
 ![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB1/DOCUMENTATION/issues.PNG)
+
+# 1B 
+
+2. Create a NLP project for the following tasks using CoreNLPInput: Choose Dataset from the sheets
+NLP Tasks:
+a. Part-of-speech (POS) tagger b. Named entity recognizer (NER) c. Co-reference resolution system d. Sentiment Analysis
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB1/DOCUMENTATION/nlp_for_dataset1.PNG)
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB1/DOCUMENTATION/nlp_for_dataset2.PNG)
+
+3. Create a simple question answering system as an extension of the dataset and tasks done in (2). (Take home assignment)
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB1/DOCUMENTATION/code%20nlp%20output.PNG)
