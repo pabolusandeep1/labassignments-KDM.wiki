@@ -6,6 +6,7 @@
 **LAB ASSIGNMENT #2**
 
 **1.In Class Question**
+
 Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text. Show your output in details.
 Input: 
 The dog saw John in the park
@@ -20,6 +21,7 @@ c.	Group by Starting Letter (Draw diagram how the spark methods used changes the
 ![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB2/documentation/2.jpg)
 
 **2.In Class Question**
+
 Write a simple spark program to read a data set and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).
 a.	Write a function F in Java using CoreNLP to extract Lemmatized Words 
 b.	Call the function F from a Spark Transformation function
@@ -28,6 +30,8 @@ Ans.
 
 
 **3.Take home Question**
+
+
 Create a simple question answering system as an extension of the data set and tasks done in (2).  Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 
 
