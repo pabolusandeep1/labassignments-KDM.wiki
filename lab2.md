@@ -22,7 +22,7 @@ c.	Group by Starting Letter (Draw diagram how the spark methods used changes the
 
 **2.In Class Question**
 
-Write a simple spark program to read a data set and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).
+Write a simple spark program to read a data set and group each word by the starting letter of its lemmatized word.
 a.	Write a function F in Java using CoreNLP to extract Lemmatized Words 
 b.	Call the function F from a Spark Transformation function
 c.	Use 1 (c) diagram to guide the rest of the task.
