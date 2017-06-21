@@ -15,6 +15,7 @@ Spark Tasks:
 a.	Map vs Flat Map
 b.	Map Reduce
 c.	Group by Starting Letter (Draw diagram how the spark methods used changes the data similar word count diagram as shown below)
+
 **Ans.**
 ![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB2/documentation/1.jpg)
  
@@ -23,17 +24,17 @@ c.	Group by Starting Letter (Draw diagram how the spark methods used changes the
 **2.In Class Question**
 
 Write a simple spark program to read a data set and group each word by the starting letter of its lemmatized word.
-a.	Write a function F in Java using CoreNLP to extract Lemmatized Words 
-b.	Call the function F from a Spark Transformation function
-c.	Use 1 (c) diagram to guide the rest of the task.
-Ans.
+a.Write a function F in Java using CoreNLP to extract Lemmatized Words 
+b.Call the function F from a Spark Transformation function
+c.Use 1 (c) diagram to guide the rest of the task.
+
+**Ans.**
 
 
 **3.Take home Question**
 
-
 Create a simple question answering system as an extension of the data set and tasks done in (2).  Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
-
+**Ans.**
 
 
 **Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.**
