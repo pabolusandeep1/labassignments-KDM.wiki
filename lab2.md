@@ -30,12 +30,14 @@ c.Use 1 (c) diagram to guide the rest of the task.
 
 **Ans.**
 
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB2/documentation/o2.PNG)
 
 **3.Take home Question**
 
 Create a simple question answering system as an extension of the data set and tasks done in (2).  Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 **Ans.**
 
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB2/documentation/output.PNG)
 
 **Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.**
 
