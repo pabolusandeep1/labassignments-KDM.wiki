@@ -41,3 +41,5 @@ Create a simple question answering system as an extension of the data set and ta
 
 **Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.**
 
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB2/documentation/flowdiag.PNG)
+
