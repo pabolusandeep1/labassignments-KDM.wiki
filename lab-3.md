@@ -17,7 +17,11 @@ c.	Find out the top TF-IDF words for the n-gram based input.
 
 ![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB3/DOCUMENTATION/3.jpg)
 
-Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
+**Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)**
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB3/DOCUMENTATION/mapreduce.jpeg)
+
+
 
 2.	In Class Question
 Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
