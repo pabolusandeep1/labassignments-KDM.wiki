@@ -21,6 +21,8 @@ c.	Find out the top TF-IDF words for the n-gram based input.
 
 ![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB3/DOCUMENTATION/mapreduce.jpeg)
 
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB3/DOCUMENTATION/mapreduce01.jpeg)
+
 
 
 2.	In Class Question
