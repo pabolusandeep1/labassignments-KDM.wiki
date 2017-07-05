@@ -41,6 +41,11 @@
 **b.	Use ConceptNet to enhance the semantic meaning of entities**
 **c.	Use WordNet and LDA to enhance the answers and reformulate or group questions**
 
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB4/documentation/2.1.JPG)
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB4/documentation/2.2.JPG)
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/LAB4/documentation/2.3.JPG)
 
 d.	Q&A System
 
