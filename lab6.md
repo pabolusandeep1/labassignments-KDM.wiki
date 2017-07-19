@@ -11,8 +11,13 @@ iv.	Add 5 individuals to the Ontology
 v.	Perform SPARQL queries based on your new object properties
 Visualize ontologies and report them from (i),(ii),(iii)and(iv) questions
 
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/Lab6/documentation/WebVOWL.JPG)
 
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/Lab6/documentation/WebVOWL1.JPG)
 
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/Lab6/documentation/WebVOWL2.JPG)
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/Lab6/documentation/validation.JPG)
 
 
 2.	Take home Question
@@ -23,3 +28,12 @@ ii.	Create a sample triplet set from your data based on the object and data prop
 iii.	Formulate 5 valid and informative queries and execute them. Report the results
 Visualize ontologies and report them from (i) and (ii) questions
 
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/Lab6/documentation/Q2.1.png)
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/Lab6/documentation/Q2.2.1.png)
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/Lab6/documentation/Q2.2.2.png)
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/Lab6/documentation/Q2.3.1.png)
+
+![](https://github.com/pabolusandeep1/labassignments-KDM/blob/master/Lab6/documentation/Q2.3.3.png)
